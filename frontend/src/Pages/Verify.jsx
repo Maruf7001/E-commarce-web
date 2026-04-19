@@ -7,7 +7,7 @@ import axios from 'axios'
 import { toast } from 'react-toastify'
 
 
-const verify = () => {
+const Verify = () => {
 
    const { navigate, token, setCartItems, backendUrl } = useContext(ShopContext)
    const [searchParams,setSearchParams] = useSearchParams()
@@ -48,4 +48,4 @@ const verify = () => {
   )
 }
 
-export default verify
+export default Verify
